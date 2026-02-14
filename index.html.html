@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Portfolio</title>
+  <style>
+    body{
+      margin:0;
+    }
+  </style>
+</head>
+
+<body>
+
+<div style="background-color:black;width:100%;height:732px; display:flex;">
+
+  <!-- LEFT SIDE -->
+  <div>
+ <img src="itself.jpeg" width="300"
+style="
+margin-left:60px;
+margin-top:40px;
+border-radius:12px;
+border:3px solid white;
+">
+
+    <h1 style="color:white; margin-left:60px; font-size:50px; font-family:Arial">
+      Hi Everyone,
+    </h1>
+    <h1 style="color:white; margin-left:60px; font-size:50px; font-family:Arial">
+      Myself Nitish Sharma.
+    </h1>
+    <h1 style="color:white; margin-left:60px; font-size:50px; font-family:Arial">
+      I am a computer engineer.
+    </h1>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div style="margin-left:auto; margin-top:60px; margin-right:300px; color:white;">
+
+    <button style="background-color:white;width:400px;height:40px;font-size:20px"
+      onclick="toggle('p')">Personal Details</button><br><br>
+
+    <button style="background-color:white;width:400px;height:40px;font-size:20px"
+      onclick="toggle('q')">Qualification</button><br><br>
+
+    <button style="background-color:white;width:400px;height:40px;font-size:20px"
+      onclick="toggle('pr')">Projects</button><br><br>
+
+    <button style="background-color:white;width:400px;height:40px;font-size:20px"
+      onclick="toggle('ts')">Technical Skills</button><br><br>
+
+    <button style="background-color:white;width:400px;height:40px;font-size:20px"
+      onclick="toggle('ss')">Soft Skills</button><br><br>
+
+    <button style="background-color:white;width:400px;height:40px;font-size:20px"
+      onclick="toggle('a')">Achievements</button>
+
+    <p id="box" style="display:none; margin-top:20px;"></p>
+  </div>
+
+</div>
+
+<script>
+function toggle(type){
+
+  let box = document.getElementById("box");
+
+  if(box.style.display=="block"){
+    box.style.display="none";
+    return;
+  }
+
+  box.style.display="block";
+
+  if(type=="p"){
+    box.innerHTML=
+    "<h3>Personal Details</h3>"+
+    "* Name: Nitish Sharma<br>"+
+    "* DOB: 09/12/2007<br>"+
+    "* Resident: Jammu & Kashmir<br>"+
+    "* Phone: 8082******09<br>"+
+    "* Email: ns1912021@gmail.com<br>"+
+    "* LinkedIn: linkedin.com/in/nitish-sharma-463374381";
+  }
+
+  if(type=="q"){
+    box.innerHTML=
+    "<h3>Qualification</h3>"+
+    "* B.Tech in Computer Science<br>"+
+    "  MIT AOE, Pune | 2025 - Present<br><br>"+
+    "* 12th (Science)<br>"+
+    "  APJ International School, J&K | 2023 - 2025 | JK Board<br><br>"+
+    "* 10th<br>"+
+    "  Holy Cross Convent School, J&K | 2022 - 2023 | JK Board";
+  }
+
+  if(type=="pr"){
+    box.innerHTML=
+    "<h3>Projects</h3>"+
+    "* Rain Detector Alarm<br>"+
+    "  Designed and implemented a rain-detecting alarm system<br>"+
+    "  using AND & NOT logic gates during 1st year of B.Tech";
+  }
+
+  if(type=="ts"){
+    box.innerHTML=
+    "<h3>Technical Skills</h3>"+
+    "* Programming Languages: C, C++, Python, Java<br>"+
+    "* Web Development: HTML, CSS, JavaScript";
+  }
+
+  if(type=="ss"){
+    box.innerHTML=
+    "<h3>Soft Skills</h3>"+
+    "* Quick Learner<br>"+
+    "* Leadership & Teamwork<br>"+
+    "* Problem Solving & Critical Thinking<br>"+
+    "* Effective Communication<br>"+
+    "* Time Management<br>"+
+    "* Creativity & Innovation<br>"+
+    "* Adaptability & Flexibility";
+  }
+
+  if(type=="a"){
+    box.innerHTML=
+    "<h3>Achievements</h3>"+
+    "* District-Level Kabaddi Player<br>"+
+    "* Zonal-Level Volleyball Player<br>"+
+    "* Active participation in extracurricular activities";
+  }
+}
+</script>
+
+</body>
+</html>
